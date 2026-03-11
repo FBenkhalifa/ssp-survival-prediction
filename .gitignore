@@ -1,0 +1,22 @@
+.vscode
+.idea
+.DS_Store
+
+# Environments
+.venv/
+.env
+
+# Data
+/data
+archive/
+
+# Results
+/out
+/artifacts
+
+# Configs
+.Rprofile
+*.egg-info/
+__pycache__/
+*.pyc
+

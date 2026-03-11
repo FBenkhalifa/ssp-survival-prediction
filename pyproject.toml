@@ -1,0 +1,35 @@
+[project]
+name = "ssp"
+version = "1.1.1"
+authors = [{ name = "Florian Benkhalifa", email = "florian.benkhalifa@student.unisg.ch" },
+    { name = "Maximilian Arrich", email = "maximilianjakob.arrich@student.unisg.ch" },
+{ name = "Enrico De Giorgi", email = "enrico.degiorgi@unisg.ch"}]
+description = "Replication package for the paper 'Do Subjective Survival Beliefs Improve Survival Prediction?' using the SHARE dataset."
+readme = "README.md"
+requires-python = ">=3.9,<=3.11"
+dependencies = [
+    "econml==0.16.0",
+    "fastparquet>=2024.11.0",
+    "lightgbm>=4.6.0",
+    "numpy>=2.0.2",
+    "pandas>=2.3.3",
+    "pyarrow>=21.0.0",
+    "pyreadstat==1.2.8",
+    "scikit-learn>=1.6.1",
+    "statsmodels>=0.14.6",
+    "tqdm>=4.67.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipython>=8.18.1",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ssp*"]
+exclude = ["data*", "output*", "R*", "renv*", "artifacts*", "results*", "out*"]

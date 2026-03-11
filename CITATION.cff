@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Do Subjective Survival Beliefs Improve Survival Prediction?"
+message: "If you use this code, please cite the following paper."
+authors:
+  - family-names: Benkhalifa
+    given-names: Florian
+  - family-names: Arrich
+    given-names: Maximilian
+  - family-names: De Giorgi
+    given-names: Enrico
+date-released: 2026
+repository-code: "https://github.com/FBenkhalifa/ssp-survival-prediction"
+license: MIT

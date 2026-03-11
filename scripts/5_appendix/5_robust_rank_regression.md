@@ -1,0 +1,1 @@
+Run 4_drivers_of_ssps_and_mortality/3_rank_regression.R to generate the robust rank regression models used in the appendix.
