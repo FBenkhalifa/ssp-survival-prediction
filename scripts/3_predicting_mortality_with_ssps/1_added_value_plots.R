@@ -80,7 +80,7 @@ add_value_plot <- plot_data %>%
   facet_wrap(~metric, ncol = 3,
              scales = 'free_y',
              labeller = labeller(metric = c('roc_auc' = "ROC AUC", 'balanced_accuracy_score' = "Balanced Accuracy"))) +
-  ylab("Marginal performance gain odf SSPs") +
+  ylab("Marginal Performance Gain of SSPs") +
   xlab("Features") +
   scale_color_manual(values = c("Fitted with SSPs" = colors$contrast, "Fitted without SSPs" = colors$base)) +
   theme_ssp() +
